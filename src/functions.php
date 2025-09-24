@@ -1,8 +1,8 @@
  <?php
  echo  "Hola mundo";
-<<<<<<< HEAD
- echo "adios" 
 
-=======
- echo "hola" 
+ echo "adios" 
+echo"friki"
+
+ echo "hola chaval" 
 >>>>>>> 1c4d30a (subiendo)
